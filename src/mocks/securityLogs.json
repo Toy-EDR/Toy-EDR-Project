@@ -1,0 +1,24 @@
+[
+  {
+    "alert_id": "AL-001",
+    "timestamp": "2026-07-16 19:30:00",
+    "category": "FIM",
+    "severity": "Critical",
+    "process_name": "unknown_patch.exe",
+    "pid": 4821,
+    "file_path": "C:\\Windows\\Temp\\unknown_patch.exe",
+    "hash_sha256": "8f3c3291ab2d1e2a9b3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b",
+    "behavior_type": "Modification"
+  },
+  {
+    "alert_id": "AL-002",
+    "timestamp": "2026-07-16 19:15:22",
+    "category": "Network",
+    "severity": "Warning",
+    "process_name": "chrome.exe",
+    "pid": 1234,
+    "file_path": "C:\\Program Files\\Google\\Chrome\\chrome.exe",
+    "hash_sha256": "4a1d4e3f2b1c0a9d8e7f6b5a4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d",
+    "behavior_type": "Suspicious Connection"
+  }
+]
