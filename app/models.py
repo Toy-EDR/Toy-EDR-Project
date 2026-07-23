@@ -15,13 +15,17 @@ class Agent(Base):
 class EndpointLog(Base):
     __tablename__ = "endpoint_logs"
 
-    log_id = Column(BigInteger, primary_key=True, index=True, autoincrement=True)
+    log_id = Column(Integer, primary_key=True, index=True, autoincrement=True)
     agent_id = Column(String(50), ForeignKey("agents.agent_id"))
     timestamp = Column(DateTime(timezone=True), default=func.now())
     event_type = Column(String(20))
     process_name = Column(String(100))
     process_path = Column(Text)
     pid = Column(Integer)
+    cmdline = Column(Text, nullable=True)
+    ip_dst = Column(String(45), nullable=True)
+    port_dst = Column(Integer, nullable=True)
+    raw_log = Column(Text, nullable=True)
 
 # 3. alerts (위협 탐지 결과 테이블)
 class Alert(Base):
