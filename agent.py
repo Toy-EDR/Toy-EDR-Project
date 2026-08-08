@@ -1,6 +1,7 @@
 import platform
 import psutil
 import json
+import SAES
 
 def get_system_info():
     """명세서 1번: 시스템 기본 정보 수집"""
